@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "334201273617",
+    "project_id": "ff-arena-27867",
+    "storage_bucket": "ff-arena-27867.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:334201273617:android:b1a9ee4076b612a82f60b0",
+        "android_client_info": {
+          "package_name": "com.ffarena.player"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBSFfp3T1Alw5pU6M92BHOf-vyh2sh9plI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
